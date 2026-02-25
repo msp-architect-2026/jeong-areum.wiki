@@ -4,7 +4,7 @@
 
 | 레이어 | 기술 스택 | 설명 |
 | :--- | :--- | :--- |
-| **Presentation** | Thymeleaf (SSR) | 사용자 UI 렌더링 및 클라이언트 요청 전달 |
+| **Presentation** | React / Next.js | 사용자 UI 렌더링 및 클라이언트 요청 전달 |
 | **Controller** | Spring Boot REST Controller | API 엔드포인트 노출 및 요청 데이터 바인딩 |
 | **Service** | Spring Service | 비즈니스 로직 처리 및 트랜잭션 관리 |
 | **Repository** | Spring Data JPA | 데이터베이스 접근 로직 (Entity 관리) |
