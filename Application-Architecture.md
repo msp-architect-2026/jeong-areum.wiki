@@ -26,10 +26,11 @@
 - **에러 핸들링**: 공통 에러 응답 구조를 통해 일관된 예외 처리 제공
 
 ## 4. 컴포넌트 다이어그램
-```mermaid
-graph TD
-    User((사용자)) --> UI[Presentation Layer: Thymeleaf]
-    UI --> Controller[API Controller: Spring Boot]
-    Controller --> Service[Business Service]
-    Service --> Repository[Data Repository: JPA]
-    Repository --> DB[(H2 Database)]
+본 프로젝트의 컴포넌트 아키텍처는 가용성과 독립성을 극대화하기 위해 다음과 같이 구성되었습니다.
+<img width="958" height="1141" alt="component-arhitecture" src="https://github.com/user-attachments/assets/87c63c85-cbae-4474-81ca-a19125e99e56" />
+
+### 주요 컴포넌트 설명
+* **Frontend Component**: React 기반의 UI를 Pod 단위로 컨테이너화하여 Ingress를 통해 외부 노출 및 부하 분산 처리.
+* **Backend Component**: Spring Boot 애플리케이션을 비즈니스 로직 단위로 분리하고, 내부 Service(LoadBalancer)를 통해 유연한 확장성 확보.
+* **Persistence Component**: JPA 엔티티 관리 및 데이터 영속성을 위한 H2 인메모리 DB 배치.
+* **Observability Component**: 시스템의 안정성을 보장하기 위해 서비스 노드와 분리된 Prometheus/Loki 기반의 모니터링 스택 통합.
