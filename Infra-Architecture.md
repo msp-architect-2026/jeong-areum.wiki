@@ -1,21 +1,14 @@
 # 🏗️ Infra Architecture (인프라 아키텍처)
 
 ## 전체 구성도
-```
-[사용자]
-   ↓
-[Ingress (Nginx)]
-   ↓
-[Kubernetes Cluster]
-   ├── Frontend Pod (Next.js) × N
-   ├── Backend Pod (Spring Boot) × N
-   └── Monitoring
-         ├── Prometheus
-         ├── Grafana
-         └── Loki + Fluent Bit
-   ↓
-[H2 In-memory DB]
-```
+본 인프라 아키텍처는 시나리오 기반의 안정성 검증을 위해 마스터 노드와 역할별 워커 노드를 분리하여 설계되었습니다.
+<img width="958" height="1141" alt="아키텍처 drawio" src="https://github.com/user-attachments/assets/14d2a480-0328-471d-a927-f9ad667a9709" />
+
+### 설계 특징
+- **Control Plane**: Master Node 내 API Server와 Argo CD를 통한 GitOps 배포 자동화 구현.
+- **Worker Node 1/2**: Frontend 및 Backend Pod를 ReplicaSet으로 구성하여 고가용성 보장.
+- **Worker Node 3**: 서비스 부하와 격리된 독립적 모니터링(Prometheus/Loki) 환경 구축.
+- **HPA**: 이벤트 트래픽 폭증 시 실시간 Pod 확장이 가능한 구조 설계.
 
 ## 구성 요소
 
