@@ -27,7 +27,7 @@
 
 ## 4. 컴포넌트 다이어그램
 본 프로젝트의 컴포넌트 아키텍처는 가용성과 독립성을 극대화하기 위해 다음과 같이 구성되었습니다.
-<img width="958" height="1141" alt="component-arhitecture" src="https://github.com/user-attachments/assets/87c63c85-cbae-4474-81ca-a19125e99e56" />
+<img width="958" height="1141" alt="아키텍처 drawio" src="https://github.com/user-attachments/assets/9c682d8b-ed3b-4362-a52f-165aa0ef054b" />
 
 ### 주요 컴포넌트 설명
 * **Frontend Component**: React 기반의 UI를 Pod 단위로 컨테이너화하여 Ingress를 통해 외부 노출 및 부하 분산 처리.
