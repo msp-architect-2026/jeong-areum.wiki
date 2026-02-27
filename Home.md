@@ -11,8 +11,8 @@
 | 🌐 **Infra Arch** | K8s 클러스터 구성, HPA, 인프라 토폴로지 | [바로가기](./Infra-Architecture) |
 | 📐 **App Arch** | 서비스 레이어 설계 및 시스템 구조도 | [바로가기](./Application-Architecture) |
 | 📊 **ERD** | 데이터 모델 모델링 및 관계도 | [바로가기](./ERD) |
-| 💡 **Decisions** | **기술 선정 근거 및 비교 분석 (평가 항목)** | [바로가기](./Tech-Stack-Decision) |
-| 📝 **Config** | **환경 설정 및 배포 명세 (평가 항목)** | [바로가기](./Configuration) |
+| 💡 **Decisions** | **기술 선정 근거 및 비교 분석** | [바로가기](./Tech-Stack-Decision) |
+| 📝 **Config** | **환경 설정 및 배포 명세** | [바로가기](./Configuration) |
 
 ---
 
