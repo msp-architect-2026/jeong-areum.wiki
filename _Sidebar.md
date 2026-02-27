@@ -14,12 +14,12 @@
 
 #### 🚀 Scenarios & Reports
 * 📈 [운영 및 검증 시나리오](./Infra-Architecture#운영-및-검증-시나리오)
-* 🚨 [장애 대응 & 트러블슈팅](./Troubleshooting)
+* 🚨 [장애 대응 & 트러블슈팅](* 🚨 [장애 대응 & 트러블슈팅](https://github.com/msp-architect-2026/jeong-areum/issues?q=is%3Aissue+label%3Atroubleshooting))
 
 ---
 
 #### 🗓️ Meeting Notes
-* 📂 [회의록 및 피드백](* 🚨 [장애 대응 & 트러블슈팅](https://github.com/msp-architect-2026/jeong-areum/issues?q=is%3Aissue+label%3Atroubleshooting))
+* 📂 [회의록 및 피드백](./Meeting-Notes)
 
 #### 🔗 Quick Links
 * 📂 [Main Repository](https://github.com/msp-architect-2026/jeong-areum)
