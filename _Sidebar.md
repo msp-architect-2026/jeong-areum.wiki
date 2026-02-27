@@ -1,4 +1,4 @@
-### ✈️ TripDeal Wiki
+### ✈️ TripDeal Wiki(./Home)
 
 ---
 
