@@ -7,7 +7,7 @@
 * 🏛️ [App Architecture](./Application-Architecture)
 * 📊 [Database (ERD)](./ERD)
 
-#### ⚙️ Technical Specs (평가 항목)
+#### ⚙️ Technical Specs
 * 💡 [기술 선정 근거](./Tech-Stack-Decision)
 * 📝 [Config 상세 명세](./Configuration)
 * 📜 [API Specification](./API)
