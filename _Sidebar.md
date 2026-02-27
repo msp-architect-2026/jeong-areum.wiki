@@ -7,12 +7,21 @@
 * 🏛️ [App Architecture](./Application-Architecture)
 * 📊 [Database (ERD)](./ERD)
 
-#### 🔌 Interface Spec
+#### ⚙️ Technical Specs (평가 항목)
+* 💡 [기술 선정 근거](./Tech-Stack-Decision)
+* 📝 [Config 상세 명세](./Configuration)
 * 📜 [API Specification](./API)
+
+#### 🚀 Scenarios & Reports
+* 📈 [운영 및 검증 시나리오](./Infra-Architecture#운영-및-검증-시나리오)
+* 🚨 [장애 대응 & 트러블슈팅](./Troubleshooting)
 
 ---
 
-#### 🔗 Links
+#### 🗓️ Meeting Notes
+* 📂 [회의록 및 피드백](./Meeting-Notes)
+
+#### 🔗 Quick Links
 * 📂 [Main Repository](https://github.com/msp-architect-2026/jeong-areum)
 * 📋 [Project Board](../../projects)
 
