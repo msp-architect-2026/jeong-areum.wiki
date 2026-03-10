@@ -16,6 +16,7 @@
 * 📈 [운영 및 검증 시나리오](./Infra-Architecture#운영-및-검증-시나리오)
 * 🚨 [장애 대응 & 트러블슈팅](https://github.com/msp-architect-2026/jeong-areum/issues?q=is%3Aissue+label%3Atroubleshooting)
 * ⭐ [핵심 기술 이슈](https://github.com/msp-architect-2026/jeong-areum/issues?q=is%3Aissue%20state%3Aopen%20label%3Aconcurrency)
+* 📊  [모니터링 장애 분석 리포트](https://github.com/msp-architect-2026/jeong-areum/issues?q=is%3Aissue%20state%3Aopen%20label%3Aconcurrency)
 
 ---
 
