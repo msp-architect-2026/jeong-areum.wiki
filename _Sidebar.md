@@ -17,7 +17,7 @@
 * 🚨 [장애 대응 & 트러블슈팅](https://github.com/msp-architect-2026/jeong-areum/issues?q=is%3Aissue+label%3Atroubleshooting)
 * ⭐ [핵심 기술 이슈](https://github.com/msp-architect-2026/jeong-areum/issues?q=is%3Aissue%20state%3Aopen%20label%3Aconcurrency)
 * 📊 [부하 테스트 리포트 모음](https://github.com/msp-architect-2026/jeong-areum/issues?q=is%3Aissue+label%3Aload-test)
-* 🔥 장애 시나리오 검증 리포트
+* 🔥 [장애 시나리오 검증 리포트](https://github.com/msp-architect-2026/jeong-areum/issues?q=is%3Aissue+label%3Afailure-test)
 
 ---
 
