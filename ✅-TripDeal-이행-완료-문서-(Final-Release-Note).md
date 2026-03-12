@@ -77,21 +77,27 @@
 #### 🎫 선착순 쿠폰 오픈 이벤트
 > 시간 기반 쿠폰 오픈 + 선착순 발급
 
-| 시간 기반 쿠폰 전체 화면 | 시간 기반 쿠폰 상세 화면 | 선착순 쿠폰 발급 상세 화면 | 선착순 쿠폰 발급 완료 화면 |
-|:---:|:---:|:---:|:---:|
-| ![](https://github.com/user-attachments/assets/3313af46-f87e-4532-8ed9-695349615ffa) | ![](https://github.com/user-attachments/assets/c48fddc6-273c-4ff7-a5e8-04957b8169b3) | ![](https://github.com/user-attachments/assets/011486a3-7bd7-434a-828f-ed736db4e650) | ![](https://github.com/user-attachments/assets/0e17d78e-1fd7-4890-964c-058bf68c90ee) |
+| 시간 기반 쿠폰 전체 화면 | 시간 기반 쿠폰 상세 화면 |
+|:---:|:---:|
+| ![](https://github.com/user-attachments/assets/3313af46-f87e-4532-8ed9-695349615ffa) | ![](https://github.com/user-attachments/assets/c48fddc6-273c-4ff7-a5e8-04957b8169b3) |
+| 선착순 쿠폰 발급 상세 화면 | 선착순 쿠폰 발급 완료 화면 |
+| ![](https://github.com/user-attachments/assets/011486a3-7bd7-434a-828f-ed736db4e650) | ![](https://github.com/user-attachments/assets/0e17d78e-1fd7-4890-964c-058bf68c90ee) |
 
 #### 📝 여행 후기 작성 / 좋아요 / 댓글
 
-| 여행 후기 전체 화면 | 여행 후기 상세 화면 | 후기 작성 전체 화면 | 후기 작성 완료 화면 |
-|:---:|:---:|:---:|:---:|
-| ![](https://github.com/user-attachments/assets/2439093d-6fc8-422b-b819-c91e2ccc9dee) | ![](https://github.com/user-attachments/assets/e6c346d7-7544-4a25-a096-cb1129cceff5) | ![](https://github.com/user-attachments/assets/a4a98c7c-dc85-498a-80b8-5fd741a50f06) | ![](https://github.com/user-attachments/assets/f7ad49c7-d221-4859-bd19-bfa6e87f9ab0) |
+| 여행 후기 전체 화면 | 여행 후기 상세 화면 |
+|:---:|:---:|
+| ![](https://github.com/user-attachments/assets/2439093d-6fc8-422b-b819-c91e2ccc9dee) | ![](https://github.com/user-attachments/assets/e6c346d7-7544-4a25-a096-cb1129cceff5) |
+| 후기 작성 전체 화면 | 후기 작성 완료 화면 |
+| ![](https://github.com/user-attachments/assets/a4a98c7c-dc85-498a-80b8-5fd741a50f06) | ![](https://github.com/user-attachments/assets/f7ad49c7-d221-4859-bd19-bfa6e87f9ab0) |
 
 #### 👤 회원가입 / 로그인 / 마이페이지
 
-| 회원가입 화면 | 로그인 화면 | 마이페이지 전체 화면 1 | 마이페이지 전체 화면 2 |
-|:---:|:---:|:---:|:---:|
-| ![](https://github.com/user-attachments/assets/6c207761-3b58-443b-848a-85d98ea1fcc3) | ![](https://github.com/user-attachments/assets/281243e3-ff9c-4a53-bde0-f6318a0fd22b) | ![](https://github.com/user-attachments/assets/6491a4dc-bcfd-4d20-a37d-fec1e5067824) | ![](https://github.com/user-attachments/assets/d10be00f-1eac-4564-9178-73c86e1ce6f0) |
+| 회원가입 화면 | 로그인 화면 |
+|:---:|:---:|
+| ![](https://github.com/user-attachments/assets/6c207761-3b58-443b-848a-85d98ea1fcc3) | ![](https://github.com/user-attachments/assets/281243e3-ff9c-4a53-bde0-f6318a0fd22b) |
+| 마이페이지 전체 화면 1 | 마이페이지 전체 화면 2 |
+| ![](https://github.com/user-attachments/assets/6491a4dc-bcfd-4d20-a37d-fec1e5067824) | ![](https://github.com/user-attachments/assets/d10be00f-1eac-4564-9178-73c86e1ce6f0) |
 
 ### 1.3 개발 환경
 
