@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2E86C1&height=200&text=✈️%20TripDeal&fontSize=60&fontColor=ffffff&fontAlign=50&fontAlignY=60&desc=Travel%20Deal%20Platform&descAlign=50&descAlignY=80&descSize=20" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2E86C1&height=250&text=✈️%20TripDeal&fontSize=60&fontColor=ffffff&fontAlign=50&fontAlignY=45&desc=Travel%20Deal%20Platform&descAlign=50&descAlignY=62&descSize=20" />
 
 <br>
 
@@ -43,6 +43,7 @@
 | 9 | [🔄 이행 과정 주요 변경사항](#9-이행-과정-주요-변경사항) | H2→MySQL, 버그 수정 |
 | 10 | [💻 로컬 데모 실행 방법](#10-로컬-데모-실행-방법) | docker-compose 로컬 실행 |
 | 11 | [✅ 최종 상태 요약](#11-최종-상태-요약) | 전체 체크리스트 |
+| 12 | [🔮 향후 개선 계획](#12-향후-개선-계획) | 애플리케이션 · 인프라 · 운영 개선 방향 |
 
 ---
 
@@ -685,3 +686,42 @@ docker-compose -f docker-compose.local.yml down
 | docker-compose.local.yml 로컬 데모 환경 | ✅ |
 | 이미지/인코딩 버그 수정 | ✅ |
 | 위키 문서화 완료 | ✅ |
+
+<br>
+
+---
+
+<br>
+
+## 12. 향후 개선 계획
+
+> 💡 한계점을 인식하고 실제 운영 환경 수준으로 개선하기 위한 계획을 수립하였다.
+
+### 12.1 애플리케이션 개선
+
+| 항목 | 현재 상태 | 개선 계획 |
+|------|-----------|-----------|
+| 마이페이지 좋아요 목록 | 좋아요 누른 게시물이 목록에 미표시 | API 연동 수정 및 프론트엔드 렌더링 로직 개선 |
+| 프로필 이미지 업로드 | 이미지 등록 기능 미동작 | 파일 업로드 API 수정 및 스토리지 연동 |
+| 인증 보안 강화 | 평문 비밀번호 비교 방식 | BCrypt 해싱 적용으로 보안 강화 |
+| API 응답 표준화 | 일부 API 응답 형식 불일치 | 공통 Response DTO 적용 |
+
+### 12.2 인프라 개선
+
+| 항목 | 현재 상태 | 개선 계획 |
+|------|-----------|-----------|
+| 클라우드 배포 | 로컬 VM 환경 (VirtualBox) | AWS EKS 또는 GKE 클라우드 환경으로 전환 |
+| 노드 자동 확장 | HPA (Pod 스케일링)만 적용 | Cluster Autoscaler(CA) 추가로 노드 자체 확장 |
+| HPA 임계치 최적화 | CPU 20% (과민 반응) | 30~40% 수준으로 조정하여 안정적 스케일링 |
+| 이미지 경량화 | 빌드 이미지 크기 최적화 미적용 | Multi-stage build 최적화로 Pod 기동 시간 단축 |
+| Alert 설정 | 미설정 | CPU 80% 초과 시 Slack 알림 연동 |
+| Ingress 도입 | NodePort 방식 사용 | Ingress Controller 도입으로 라우팅 일원화 |
+| 메모리 Limit | 512Mi | 1Gi로 증가하여 OOM 방지 |
+
+### 12.3 운영 개선
+
+| 항목 | 현재 상태 | 개선 계획 |
+|------|-----------|-----------|
+| 무중단 배포 | 롤링 업데이트 기본 설정 | Blue/Green 또는 Canary 배포 전략 도입 |
+| 백업 정책 | PVC 단순 저장 | MySQL 정기 백업 및 복구 절차 수립 |
+| 보안 | 기본 설정 | Network Policy, RBAC 강화 |
