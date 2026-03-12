@@ -62,6 +62,8 @@
 
 단순한 CRUD 애플리케이션이 아닌, **실제 서비스 운영 환경에서 발생할 수 있는 문제**(동시성, 장애 복구, 트래픽 급증 등)를 직접 경험하고 해결하기 위해 **여행 딜 플랫폼 TripDeal**을 주제로 선정하였다.
 
+<br>
+
 ### 1.2 서비스 소개
 
 **TripDeal**은 여행 상품 선착순 할인 쿠폰을 제공하는 플랫폼으로, 다음 기능을 제공한다.
@@ -289,6 +291,7 @@ Entity (Domain): User / Review / Coupon / Comment / CouponEvent
       ▼
 MySQL 8 (tripdealdb)
 ```
+<br>
 
 ### 4.2 DB 스키마
 
@@ -338,6 +341,8 @@ if (remaining < 0) {
 - HTTP 200 (발급 성공): 정확히 100건
 - Redis 최종 재고: 0 (초과 발급 없음 확인)
 
+<br>
+
 ### 5.2 HPA 오토스케일링
 
 ```yaml
@@ -350,6 +355,8 @@ tripdeal-backend-hpa:
 - CPU 사용률 20% 초과 시 자동 Scale Out
 - 부하 감소 시 자동 Scale In
 - metrics-server 기반 실시간 메트릭 수집
+
+<br>
 
 ### 5.3 MySQL PVC 영구 저장
 
@@ -374,7 +381,7 @@ spec:
 
 ---
 
-## 6. 부하테스트 결과
+## 📊 6. 부하테스트 결과
 
 ### 6.1 테스트 환경
 
@@ -384,6 +391,8 @@ spec:
 | 대상 엔드포인트 | GET /api/reviews |
 | 인프라 | Kubernetes (master + worker1 + worker2) |
 | HPA 설정 | CPU 50% (기본) / 20% (임계치 조정 테스트) |
+
+<br>
 
 ### 6.2 결과 요약
 
@@ -395,12 +404,26 @@ spec:
 | Level 4 | 1,500명 (HPA 50%) | 100% | 16.52초 | 25.6초 | 76.14/s | 2개 |
 | Level 5 | 1,500명 (HPA 20%) | 100% | 20.78초 | - | 58.31/s | 5개 |
 
+<br>
+
+#### 📸 테스트 결과 캡처
+
+| Level 1 (50명) | Level 2 (100명) |
+|:---:|:---:|
+| ![](https://github.com/user-attachments/assets/8899869e-de5c-46c6-b797-5916c79193ab) | ![](https://github.com/user-attachments/assets/3dcb1d04-8f44-4412-99d7-26fb46b16646) |
+
+| Level 3 (1,000명) | Level 4 (1,500명 HPA 50%) | Level 5 (1,500명 HPA 20%) |
+|:---:|:---:|:---:|
+| ![](https://github.com/user-attachments/assets/9c430dd1-ac47-4f72-ad74-5aea53d0cf44) | ![](https://github.com/user-attachments/assets/a13cc8a4-437e-441e-9d9d-1da2ee196071) | ![](https://github.com/user-attachments/assets/8cacfb09-252b-4b13-9246-1df7f63ae359) |
+
+<br>
+
 ### 6.3 핵심 분석
 
 **정상 구간 (50명 ~ 100명)**
 - 성공률 100%, 평균 응답 0.5초 이하
-- CPU 사용률 낮음 → HPA 동작 없음
-- 실제 서비스 운영 가능한 쾌적한 구간
+- CPU 사용률 상승 확인되나 HPA 동작 임계치(50%) 미달
+- 실제 서비스 운영 가능한 구간
 
 **임계점 도달 (1,000명)**
 - 평균 응답 시간 14.83초 (100명 대비 약 30배 증가)
@@ -413,6 +436,8 @@ spec:
 - 단, 스케일 아웃 과정에서 노드 자원 경합 발생
 - 응답 시간 소폭 증가 (16.52초 → 20.78초)
 
+<br>
+
 ### 6.4 결론 및 인사이트
 
 > 사용자가 15배 증가했을 때 응답 속도는 약 40배 느려짐. HPA를 통한 자동 확장이 동작하였으나, VM 스펙 한계로 인해 스케일 아웃 자체가 추가 부하를 유발하는 현상 확인.
@@ -424,7 +449,7 @@ spec:
 
 ---
 
-## 7. 장애 복구 검증
+## 🚨 7. 장애 복구 검증
 
 ### 7.1 시나리오 1: Pod Failure
 
@@ -441,6 +466,8 @@ kubectl get pods -w
 ```
 
 **분석:** Pod 삭제 즉시 Deployment Controller가 감지하여 새 Pod를 자동 스케줄링, 목표 Replicas 유지
+
+<br>
 
 ### 7.2 시나리오 2: Node Down
 
@@ -459,6 +486,15 @@ k8s-master    Ready
 k8s-worker1   NotReady   ← 전원 차단
 k8s-worker2   Ready
 ```
+
+**📸 장애 복구 캡처:**
+
+| 노드 상태 확인 | Pod 재배치 과정 |
+|:---:|:---:|
+| ![](https://github.com/user-attachments/assets/402bc584-9ab0-43b4-92ac-803696ad094c) | ![](https://github.com/user-attachments/assets/56035db6-1409-4f49-a99a-7e7a45d5274b) |
+| `k8s-worker1 NotReady` 감지 | `CrashLoopBackOff → Running` 자동 재배치 |
+
+<br>
 
 ### 7.3 모니터링 기반 장애 분석
 
@@ -482,6 +518,8 @@ k8s-worker2   Ready
 | Heap Used | 35% | 37% |
 | Load Average | 1.6 | 10.7 |
 
+<br>
+
 ### 7.4 종합 검증 결과
 
 | 검증 항목 | 결과 |
@@ -493,7 +531,7 @@ k8s-worker2   Ready
 
 ---
 
-## 8. 모니터링 스택
+## 📈 8. 모니터링 스택
 
 ### 8.1 구성
 
@@ -515,7 +553,7 @@ k8s 클러스터 (monitoring 네임스페이스)
 
 ---
 
-## 9. 이행 과정 주요 변경사항
+## 🔄 9. 이행 과정 주요 변경사항
 
 ### 9.1 H2 → MySQL 전환
 
@@ -551,7 +589,7 @@ k8s 클러스터 (monitoring 네임스페이스)
 
 ---
 
-## 10. 로컬 데모 실행 방법
+## 💻 10. 로컬 데모 실행 방법
 
 Docker Desktop이 설치된 환경에서 k8s 클러스터 없이 바로 실행 가능하다.
 
@@ -580,9 +618,9 @@ docker-compose -f docker-compose.local.yml down
 | MySQL | 3307 |
 | Redis | 6379 |
 
----
+<br>
 
-## 11. 발표용 시연 계정
+**발표용 시연 계정: **
 
 | 구분 | 이메일 | 비밀번호 |
 |------|--------|---------|
@@ -591,7 +629,7 @@ docker-compose -f docker-compose.local.yml down
 
 ---
 
-## 12. 최종 상태 요약
+## ✅ 11. 최종 상태 요약
 
 | 항목 | 상태 |
 |------|------|
