@@ -32,6 +32,7 @@
 
 #### 📦 Migration & Final
 * ✅ [이행 완료 문서 (Final Release Note)](https://github.com/msp-architect-2026/jeong-areum/wiki/%E2%9C%85-TripDeal-%EC%9D%B4%ED%96%89-%EC%99%84%EB%A3%8C-%EB%AC%B8%EC%84%9C-(Final-Release-Note))
+* 🔮 [향후 개선 계획](https://github.com/msp-architect-2026/jeong-areum/wiki/%F0%9F%94%AE-%ED%96%A5%ED%9B%84-%EA%B0%9C%EC%84%A0-%EA%B3%84%ED%9A%8D)
 
 ---
 > **Project Goal:**
