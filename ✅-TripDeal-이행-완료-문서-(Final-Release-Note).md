@@ -1,13 +1,10 @@
 <div align="center">
-<h1>🔵 MSP 아키텍트 교육 과정 🔵</h1>
 
-**개인 프로젝트**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2E86C1&height=200&text=✈️%20TripDeal&fontSize=60&fontColor=ffffff&fontAlign=50&fontAlignY=60&desc=Travel%20Deal%20Platform&descAlign=50&descAlignY=80&descSize=20" />
 
-<br><br>
+<br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=2E86C1&height=120&section=header&text=✈️%20TripDeal&fontSize=50&fontColor=ffffff&fontAlign=50&fontAlignY=65" />
-
-**여행 딜 플랫폼 · Travel Deal Platform**
+**🎓 MSP 아키텍트 교육 과정 &nbsp;·&nbsp; 🗂️ 개인 프로젝트**
 
 <br>
 
@@ -19,10 +16,13 @@
 
 ![](https://img.shields.io/badge/Status-Completed-85C1E9?style=flat-square&logoColor=white)
 ![](https://img.shields.io/badge/Course-MSP_Architect-1A5276?style=flat-square&logoColor=white)
+![](https://img.shields.io/badge/Type-개인_프로젝트-2E86C1?style=flat-square&logoColor=white)
 
 <br>
 
-> 🌏 *여행을 더 스마트하게, 딜을 더 쉽게*
+*🌏 여행을 더 스마트하게, 딜을 더 쉽게*
+
+<br>
 
 </div>
 
@@ -101,7 +101,11 @@
 | 형상 관리 | GitHub (소스) + GitLab (CI/CD) |
 | 컨테이너 레지스트리 | Docker Hub (armddi) |
 
+<br>
+
 ---
+
+<br>
 
 ## 2. 최종 기술 스택
 
@@ -198,7 +202,11 @@
 | ![](https://img.shields.io/badge/Monitoring-E6522C?style=flat-square&logo=prometheus&logoColor=white) | Prometheus + Grafana | latest | :30091, :30092 |
 | ![](https://img.shields.io/badge/Logging-F0A830?style=flat-square&logo=grafana&logoColor=white) | Loki + Fluent Bit | latest | DaemonSet |
 
+<br>
+
 ---
+
+<br>
 
 ## 3. 최종 인프라 아키텍처
 
@@ -259,7 +267,11 @@ Kubernetes Cluster
 | Backend | armddi/tripdeal-backend:v12 | UTF-8 인코딩 설정 추가 |
 | Frontend | armddi/tripdeal-frontend:v15 | nginx /images/ 경로 추가, 쿠폰 오픈 시간 설정 |
 
+<br>
+
 ---
+
+<br>
 
 ## 4. 애플리케이션 구조
 
@@ -304,7 +316,11 @@ MySQL 8 (tripdealdb)
 | comments | id, review_id, author_email, author_name, content | 댓글 |
 | review_likes | id, user_id, review_id | 후기 좋아요 |
 
+<br>
+
 ---
+
+<br>
 
 ## 5. 핵심 기술 구현
 
@@ -379,7 +395,11 @@ spec:
     path: /data/mysql
 ```
 
+<br>
+
 ---
+
+<br>
 
 ## 6. 부하테스트 결과
 
@@ -447,7 +467,11 @@ spec:
 - Pod 기동 시간 단축을 위한 이미지 경량화 필요
 - 실제 클라우드 환경에서는 노드 자체 확장(CA)으로 해결 가능
 
+<br>
+
 ---
+
+<br>
 
 ## 7. 장애 복구 검증
 
@@ -529,7 +553,11 @@ k8s-worker2   Ready
 | 서비스 무중단 유지 | ✅ |
 | Kubernetes HA 동작 확인 | ✅ |
 
+<br>
+
 ---
+
+<br>
 
 ## 8. 모니터링 스택
 
@@ -551,7 +579,11 @@ k8s 클러스터 (monitoring 네임스페이스)
 | Grafana | http://192.168.56.10:30092 | admin / admin123 |
 | Prometheus | http://192.168.56.11:30091 | - |
 
+<br>
+
 ---
+
+<br>
 
 ## 9. 이행 과정 주요 변경사항
 
@@ -587,7 +619,11 @@ k8s 클러스터 (monitoring 네임스페이스)
 | 마이페이지 내 후기 미표시 | NEXT_PUBLIC_API_URL undefined | /api로 직접 경로 지정 |
 | MySQL PVC 미설정 | 파드 재시작 시 데이터 유실 | hostPath PV + PVC 추가 |
 
+<br>
+
 ---
+
+<br>
 
 ## 10. 로컬 데모 실행 방법
 
@@ -620,14 +656,18 @@ docker-compose -f docker-compose.local.yml down
 
 <br>
 
-**발표용 시연 계정: **
+**발표용 시연 계정:**
 
 | 구분 | 이메일 | 비밀번호 |
 |------|--------|---------|
 | 데모 계정 | armddi@tripdeal.com | Tripdeal2026! |
 | 테스트 유저 | user1@test.com ~ user100@test.com | 1234 |
 
+<br>
+
 ---
+
+<br>
 
 ## 11. 최종 상태 요약
 
