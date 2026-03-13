@@ -106,3 +106,11 @@ Ref: review_bookmarks.review_id > reviews.id
 Ref: event_downloads.event_id > events.id
 Ref: event_downloads.user_id > users.id
 ```
+
+---
+
+| [ ⬅️ Previous ] | [ 🏠 List ] | [ ➡️ Next ] |
+| :--- | :---: | ---: |
+| [[Application Architecture]] | [[Home]] | [[Tech Stack Decision]] |
+
+---
