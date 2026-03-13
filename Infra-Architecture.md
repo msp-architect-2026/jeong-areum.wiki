@@ -67,6 +67,6 @@
 
 | [ ⬅️ Previous ] | [ 🏠 List ] | [ ➡️ Next ] |
 | :--- | :---: | ---: |
-| [[Home]] | [[Home]] | [[Application Architecture]] |
+| [[Home]] | [[Home]] | [] |
 
 ---
