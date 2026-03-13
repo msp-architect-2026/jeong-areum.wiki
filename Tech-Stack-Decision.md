@@ -76,3 +76,11 @@
 ### 📝 Logging: Loki & Fluent Bit
 
 * **선정 이유:** 분산된 컨테이너의 로그를 중앙으로 수집하여, 장애 발생 시 원인을 빠르게 추적(Troubleshooting)할 수 있는 환경을 구축했습니다.
+
+---
+
+| [ ⬅️ Previous ] | [ 🏠 List ] | [ ➡️ Next ] |
+| :--- | :---: | ---: |
+| [[ERD]] | [[Home]] | [[Configuration]] |
+
+---
