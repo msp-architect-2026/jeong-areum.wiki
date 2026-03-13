@@ -26,7 +26,7 @@
 
 #### 🔗 Quick Links
 * 📂 [Main Repository](https://github.com/msp-architect-2026/jeong-areum)
-* 📋 [Project Board](../../projects)
+* 📋 [Project Board](https://github.com/msp-architect-2026/jeong-areum/projects?query=is%3Aopen)
 
 ---
 
