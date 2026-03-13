@@ -22,7 +22,7 @@
 ---
 
 #### 🗓️ Meeting Notes
-* 📂 [회의록 및 피드백](https://github.com/msp-architect-2026/jeong-areum/issues?q=is%3Aissue%20state%3Aopen%20label%3Amentoring)
+* 📂 [회의록 및 피드백](https://github.com/msp-architect-2026/jeong-areum/issues?q=is%3Aissue%20state%3Aclosed%20label%3Amentoring)
 
 #### 🔗 Quick Links
 * 📂 [Main Repository](https://github.com/msp-architect-2026/jeong-areum)
