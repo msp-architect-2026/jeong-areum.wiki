@@ -26,3 +26,11 @@
     * **선정 이유:** 트래픽 급증 시 신규 Pod가 생성되는 시간을 고려하여 여유 있게 50%를 임계치로 설정했습니다.
 * **Resource Limits:**
     * 서비스 안정성을 위해 Pod당 최소(Requests) 및 최대(Limits) 자원을 할당하여 특정 Pod의 자원 독점을 방지했습니다.
+
+---
+
+| [ ⬅️ Previous ] | [ 🏠 List ] | [ ➡️ Next ] |
+| :--- | :---: | ---: |
+| [[Tech Stack Decision]] | [[Home]] | [[API Specification]] |
+
+---
