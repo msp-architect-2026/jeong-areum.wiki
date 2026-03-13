@@ -79,3 +79,11 @@
 
 ---
 💡 **Notice:** 상세 일감 및 진척도는 [GitHub Project Board](../../projects)에서 확인하실 수 있습니다.
+
+---
+
+| [ ⬅️ Previous ] | [ 🏠 List ] | [ ➡️ Next ] |
+| :--- | :---: | ---: |
+| | **Home** | [[Infra Architecture]] |
+
+---
