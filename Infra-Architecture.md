@@ -62,3 +62,11 @@
 * **인프라적 대응:** * Kubernetes **HPA 임계치 하향 조정** (CPU 70% → 50%)을 통해 선제적 확장 유도
     * DB Connection Pool 설정 최적화 및 Read-Replica 도입을 통한 부하 분산 설계
 * **최종 결과:** 해결 방안 적용 후 동일 트래픽 조건에서 **Error Rate 0%** 달성 확인
+
+---
+
+| [ ⬅️ Previous ] | [ 🏠 List ] | [ ➡️ Next ] |
+| :--- | :---: | ---: |
+| [[Home]] | [[Home]] | [[Application Architecture]] |
+
+---
