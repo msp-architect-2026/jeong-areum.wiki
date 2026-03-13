@@ -29,3 +29,10 @@
 본 프로젝트의 컴포넌트 아키텍처는 가용성과 독립성을 극대화하기 위해 다음과 같이 구성되었습니다.
 <img width="840" height="496" alt="image" src="https://github.com/user-attachments/assets/43af9483-d970-4e3a-b145-aa9aa2f49c42" />
 
+---
+
+| [ ⬅️ Previous ] | [ 🏠 List ] | [ ➡️ Next ] |
+| :--- | :---: | ---: |
+| [[Infra Architecture]] | [[Home]] | [[ERD]] |
+
+---
