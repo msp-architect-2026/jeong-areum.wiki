@@ -31,6 +31,6 @@
 
 | [ ⬅️ Previous ] | [ 🏠 List ] | [ ➡️ Next ] |
 | :--- | :---: | ---: |
-| [[Tech Stack Decision]] | [[Home]] | [[API Specification]] |
+| [[Tech Stack Decision]] | [[Home]] | [[API]] |
 
 ---
